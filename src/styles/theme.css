@@ -26,9 +26,9 @@
 [data-theme="dark"] {
   --background: #212737;
   --foreground: #eaedf3;
-  --accent: #b794f6;
+  --accent: #e0a0c4;
   --accent-foreground: #1a0d1a;
   --muted: #513f51;
-  --muted-foreground: #c4a7e7;
-  --border: #b794f6;
+  --muted-foreground: #c9aebb;
+  --border: #a87c97;
 }
