@@ -27,7 +27,18 @@ export default defineAstroPaperConfig({
     search: "pagefind",
     toc: true,
   },
-  socials: [],
+  socials: [
+    {
+      name: "github",
+      url: "https://github.com/DogParty",
+      linkTitle: "DogParty on GitHub",
+    },
+    {
+      name: "mail",
+      url: "mailto:lottery-91astern@icloud.com",
+      linkTitle: "Email me",
+    },
+  ],
   shareLinks: [
     { name: "x", url: "https://x.com/intent/post?url=" },
     { name: "mail", url: "mailto:?subject=See%20this%20post&body=" },
