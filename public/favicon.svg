@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#fbfaf7"/>
+  <circle cx="32" cy="32" r="23" fill="none" stroke="#9c3b2e" stroke-width="3"/>
+  <circle cx="32" cy="32" r="8" fill="#9c3b2e"/>
+  <text x="32" y="13" font-family="Helvetica, Arial, sans-serif" font-size="7" fill="#6b675f" text-anchor="middle">MENU</text>
+  <text x="32" y="57" font-family="Helvetica, Arial, sans-serif" font-size="7" fill="#6b675f" text-anchor="middle">▶▶</text>
+</svg>
