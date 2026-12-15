@@ -1,5 +1,5 @@
 ---
-title: "The iPod's Lost FairPlay: Cracking the Game DRM Nobody Cracked"
+title: "Cracking the iPod's 20 year old game DRM"
 author: "The Click Wheel Files"
 pubDatetime: 2026-12-13T00:00:00Z
 featured: true
@@ -13,7 +13,7 @@ tags:
 description: "How the iPod Click Wheel game DRM actually works"
 ---
 
-I loved the iPod. It's how I learned to code. A lot of people learned to code in school while I originally learned C to make games for iPod Linux. Learning to hack the iPod at an early age gave me a lifelong love for hacking and software engineering and I couldn't be more grateful for the little device. Even now, my PS5, iPhone Duo, Switch 2, Kindle, and more are all hacked in one way or another. In all these years, though, one thing about the iPod bothered me more than it should have: the click wheel games.
+I loved the original iPods; they're actually how I learned to code! A lot of people learned to code in school while I originally learned C to make games for iPod Linux. Learning to hack the iPod at an early age gave me a lifelong love for hacking and software engineering and I couldn't be more grateful for the little device. Even now, my PS5, iPhone Duo, Switch 2, Kindle, and more are all hacked in one way or another. In all these years, though, one thing about the iPod bothered me more than it should have: the click wheel games.
 
 The iPod click wheel games were a fun idea for Apple's extremely popular mp3 player. Apple sold them through iTunes from 2006 to around 2011 and squeezed some pretty impressive games onto a 320×240 screen and a strange scroll wheel input device. There were real ports of *Peggle*, *Zuma*, *Bomberman*, etc. There were also licensed original games like *Sims DJ* and *LOST*. Apple's first version of *Texas Hold'em* was also on the platform! 
 
